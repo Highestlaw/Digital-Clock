@@ -1,0 +1,28 @@
+
+/* Container that holds the background image */
+.clock-container {
+  height: 100vh; /* Full screen */
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  font-family: 'Orbitron', sans-serif; /* Digital-style font */
+}
+
+/* Clock box */
+.clock {
+  background: rgba(0, 0, 0, 0.6); /* Semi-transparent background */
+  padding: 40px 80px;
+  border-radius: 20px;
+  box-shadow: 0 0 25px rgba(0, 0, 0, 0.8);
+}
+
+/* Time text */
+.clock span {
+  font-size: 4rem;
+  color: #00ffcc;
+  font-weight: bold;
+}
